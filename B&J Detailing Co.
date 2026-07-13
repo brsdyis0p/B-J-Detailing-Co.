@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>B&J Detailing Co — Mobile Auto Detailing in Alliance</title>
+  <meta name="description" content="Premium mobile auto detailing in Alliance. Interior and exterior packages. We come to you with spotless results." />
+  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700&display=swap)" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0B1620;
+      --navy:#0E2233;
+      --ink:#111111;
+      --silver:#C8CDD2;
+      --accent:#2D7FF9;
+      --white:#ffffff;
+      --muted:#8D98A1;
+      --max:1120px;
+      --radius:14px;
+      --shadow:0 10px 30px rgba(0,0,0,.15);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:#0B1116;color:#0E2233;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+    img{max-width:100%;height:auto;display:block}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+    header.site{
+      position:sticky;top:0;z-index:50;background:#0B1116CC;backdrop-filter:saturate(160%) blur(8px);
+      border-bottom:1px solid #10161C;
+    }
+    .site .bar{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;color:#EAF2FF;text-decoration:none}
+    .brand .logo{
+      width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,#0E2233 0%,#2D7FF9 100%);
+      display:grid;place-items:center;color:#fff;font-weight:800;font-family:Montserrat,Inter,sans-serif;letter-spacing:.5px;
+      box-shadow:var(--shadow)
+    }
+    nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+    nav a{color:#CFE0FF;font-weight:600}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      background:var(--accent);color:#fff;border:none;border-radius:999px;
+      padding:12px 18px;font-weight:700;box-shadow:0 6px 20px rgba(45,127,249,.35);cursor:pointer
+    }
+    .btn.secondary{background:#15253A;color:#E3EEFF;box-shadow:none;border:1px solid #1f3350}
+    .btn.small{padding:9px 14px;font-weight:600}
+    .hero{
+      background:
+        radial-gradient(1200px 500px at 70% -50%, rgba(45,127,249,.25), transparent 60%),
+        radial-gradient(900px 400px at -20% 10%, rgba(14,34,51,.55), transparent 60%),
+        #0B1116;
+      color:#EAF2FF;
+      padding:80px 0 40px
+    }
+    .hero .grid{display:grid;gap:28px;grid-template-columns:1.2fr 1fr;align-items:center}
+    @media (max-width:920px){.hero .grid{grid-template-columns:1fr}}
+    .eyebrow{color:#9FB7D6;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700}
+    h1{font-family:Montserrat,Inter,sans-serif;font-size:clamp(28px,4vw,46px);line-height:1.15;margin:8px 0 14px}
+    .lead{color:#CFE0FF;font-size:1.05rem;margin:0 0 20px}
+    .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+    .hero .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .badge{display:inline-flex;align-items:center;gap:8px;background:#0E2233;border:1px solid #1a2f49;color:#CFE0FF;padding:8px 12px;border-radius:999px;font-size:.9rem}
+    .card{
+      background:#0C1420;border:1px solid #132235;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden
+    }
+    section{padding:56px 0}
+    section.alt{background:#0A0F15}
+    h2{font-family:Montserrat,Inter,sans-serif;color:#EAF2FF;font-size:clamp(22px,3vw,32px);margin:0 0 18px}
+    p,li{color:#CFE0FF}
+    .about{display:grid;gap:24px;grid-template-columns:1.2fr .8fr;align-items:center}
+    @media (max-width:920px){.about{grid-template-columns:1fr}}
+    .services .grid{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+    @media (max-width:1100px){.services .grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:700px){.services .grid{grid-template-columns:1fr}}
+    .price{color:#9CC1FF;font-weight:700}
+    .pkg{padding:18px}
+    .pkg ul{margin:10px 0 0;padding-left:18px}
+    .gallery .grid{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
+    @media (max-width:900px){.gallery .grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:600px){.gallery .grid{grid-template-columns:1fr}}
+    .how .steps{display:grid;gap:14px;grid-template-columns:repeat(4,1fr)}
+    @media (max-width:1000px){.how .steps{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:600px){.how .steps{grid-template-columns:1fr}}
+    .step{padding:16px}
+    .faq details{background:#0C1420;border:1px solid #132235;border-radius:12px;padding:14px}
+    .faq details+details{margin-top:10px}
+    .cta-panel{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:18px}
+    .contact-grid{display:grid;gap:18px;grid-template-columns:1.1fr .9fr;align-items:start}
+    @media (max-width:920px){.contact-grid{grid-template-columns:1fr}}
+    form .row{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+    @media (max-width:600px){form .row{grid-template-columns:1fr}}
+    label{display:block;color:#CFE0FF;font-weight:600;margin-bottom:6px}
+    input,select,textarea{
+      width:100%;background:#0E1A27;border:1px solid #1a2f49;color:#EAF2FF;border-radius:10px;padding:12px 12px;
+      font:inherit
+    }
+    textarea{min-height:110px;resize:vertical}
+    .note{color:#9FB7D6;font-size:.92rem}
+    .footer{
+      background:#0A0F15;border-top:1px solid #10161C;color:#A8B7C8;padding:28px 0
+    }
+    .minitext{font-size:.9rem;color:#9FB7D6}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;border:1px solid #1a2f49;background:#0E2233;color:#CFE0FF}
+    .map{aspect-ratio:16/9;background:#0C1420;border:1px solid #132235;border-radius:var(--radius);display:grid;place-items:center;color:#9FB7D6;overflow:hidden}
+    .divider{height:1px;background:#10161C;margin:24px 0}
+    /* Utility */
+    .muted{color:#9FB7D6}
+    .center{text-align:center}
+    .sp-8{height:8px}.sp-12{height:12px}.sp-18{height:18px}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="B&J Detailing Co home">
+        <div class="logo">B&J</div>
+        <div>
+          <div style="font-family:Montserrat,Inter,sans-serif;font-weight:800;letter-spacing:.3px">B&J Detailing Co</div>
+          <div class="minitext">Mobile Auto Detailing</div>
+        </div>
+      </a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact" class="btn small" style="text-decoration:none">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="hero">
+    <div class="wrap grid">
+      <div>
+        <div class="eyebrow">Premium Mobile Detailing</div>
+        <h1>Shine that turns heads.</h1>
+        <p class="lead">Interior and exterior detailing for cars, trucks, and SUVs. We come to you with spotless results in <strong>Alliance</strong>.</p>
+        <div class="ctas">
+          <a href="#contact" class="btn">Book Now</a>
+          <a href="#services" class="btn secondary">View Packages</a>
+        </div>
+        <div class="badges">
+          <span class="badge">✅ Fully insured</span>
+          <span class="badge">🌿 Eco‑friendly options</span>
+          <span class="badge">⭐ 5‑star rated</span>
+          <span class="badge">📍 Mobile service</span>
+        </div>
+      </div>
+      <div class="card" aria-hidden="true">
+        <img src="[images.unsplash.com](https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?q=80&w=1600&auto=format&fit=crop)" alt="Freshly detailed black sedan with glossy reflections" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="alt">
+    <div class="wrap about">
+      <div>
+        <h2>About B&J</h2>
+        <p>We’re two friends who turned a weekend passion into B&J Detailing Co. We treat every vehicle like it’s our own—paying attention to the tiny details that make a big difference. From daily drivers to weekend toys, our goal is simple: deliver showroom shine and hassle‑free service at your driveway or office.</p>
+        <div class="sp-12"></div>
+        <div class="pill">Hours: Mon–Sat 8am–6pm</div>
+        <span class="pill">Service area: <strong>Alliance</strong></span>
+      </div>
+      <div class="card">
+        <img src="[images.unsplash.com](https://images.unsplash.com/photo-1516744096552-aec945acef09?q=80&w=1600&auto=format&fit=crop)" alt="B&J Detailing team with mobile detailing setup" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="wrap services">
+      <h2>Detailing Packages</h2>
+      <p class="muted">All packages include a gentle foam hand wash and air‑dry to minimize swirls. Final pricing depends on size and condition.</p>
+      <div class="sp-12"></div>
+      <div class="grid">
+        <article class="card pkg">
+          <h3 style="margin:0 0 4px;color:#EAF2FF">Express Wash</h3>
+          <div class="price">$59 sedan / $69 SUV‑Truck</div>
+          <ul>
+            <li>Foam hand wash</li>
+            <li>Wheel and tire clean</li>
+            <li>Quick interior vacuum</li>
+            <li>Glass inside/out</li>
+            <li>Tire shine</li>
+          </ul>
+          <div class="sp-12"></div>
+          <a class="btn small" href="#contact">Book Express</a>
+        </article>
+
+        <article class="card pkg">
+          <h3 style="margin:0 0 4px;color:#EAF2FF">Interior Refresh</h3>
+          <div class="price">$139 sedan / $159 SUV‑Truck</div>
+          <ul>
+            <li>Deep vacuum and crevice clean</li>
+            <li>Interior wipe‑down (dash, console, doors)</li>
+            <li>Steam sanitation on high‑touch areas</li>
+            <li>Glass inside/out</li>
+            <li>Rubber mat wash</li>
+          </ul>
+          <p class="note">Add‑ons: Pet hair removal (+$25), Fabric protectant (+$20)</p>
+          <a class="btn small" href="#contact">Book Interior</a>
+        </article>
+
+        <article class="card pkg">
+          <h3 style="margin:0 0 4px;color:#EAF2FF">Exterior Shine</h3>
+          <div class="price">$149 sedan / $169 SUV‑Truck</div>
+          <ul>
+            <li>Decontamination wash</li>
+            <li>Light clay bar treatment</li>
+            <li>Machine‑applied sealant (3–4 mo.)</li>
+            <li>Wheel & tire detail, trim restore</li>
+          </ul>
+          <p class="note">Add‑ons: One‑step polish (+$99), Ceramic topper (+$59)</p>
+          <a class="btn small" href="#contact">Book Exterior</a>
+        </article>
+
+        <article class="card pkg">
+          <h3 style="margin:0 0 4px;color:#EAF2FF">Full Detail</h3>
+          <div class="price">$259 sedan / $299 SUV‑Truck</div>
+          <ul>
+            <li>Interior Refresh + Exterior Shine</li>
+            <li>Leather clean & condition (if applicable)</li>
+            <li>Engine bay wipe-down (on request)</li>
+          </ul>
+          <a class="btn small" href="#contact">Book Full Detail</a>
+        </article>
+
+        <article class="card pkg">
+          <h3 style="margin:0 0 4px;color:#EAF2FF">Paint Enhancement</h3>
+          <div class="price">from $399</div>
+          <ul>
+            <li>Paint inspection</li>
+            <li>One‑step machine polish for gloss</li>
+            <li>Sealant or ceramic topper</li>
+          </ul>
+          <a class="btn small" href="#contact">Get Quote</a>
+        </article>
+
+        <article class="card pkg">
+          <h3 style="margin:0 0 4px;color:#EAF2FF">Ceramic Coating</h3>
+          <div class="price">from $799</div>
+          <ul>
+            <li>Decon + clay + multi‑stage polish</li>
+            <li>2–3 year ceramic coating on paint</li>
+            <li>Hydrophobic, UV protection, easier washes</li>
+          </ul>
+          <p class="note">Vehicle inspection required for final quote.</p>
+          <a class="btn small" href="#contact">Request Inspection</a>
+        </article>
+      </div>
+
+      <div class="sp-18"></div>
+      <div class="card">
+        <div class="cta-panel">
+          <div>
+            <strong style="color:#EAF2FF">A la carte add‑ons</strong>
+            <div class="muted">Headlight restoration ($79/pair), Ozone odor ($69), Pet hair (heavy $40–$80), Stain extraction ($30–$80/area), Trim restore ($40–$80), Engine bay ($49)</div>
+          </div>
+          <!-- Click-to-text button -->
+          <a class="btn" href="sms:+13302573987?&body=Hi%2C%20I%27d%20like%20a%20detailing%20quote.%20Vehicle%3A%20%5Byear%20make%20model%5D.%20Service%3A%20%5Bpackage%5D.%20Photos%3A%20%5Battach%5D.">Text for Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="alt gallery">
+    <div class="wrap">
+      <h2>Before & After</h2>
+      <p class="muted">Real results from recent details.</p>
+      <div class="sp-12"></div>
+      <div class="grid">
+        <figure class="card"><img src="[images.unsplash.com](https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=1600&auto=format&fit=crop)" alt="Interior with heavy pet hair before detailing"><figcaption class="minitext" style="padding:10px 12px">Heavy pet hair — Interior Refresh + Pet Hair Removal</figcaption></figure>
+        <figure class="card"><img src="[images.unsplash.com](https://images.unsplash.com/photo-1542362567-b07e54358753?q=80&w=1600&auto=format&fit=crop)" alt="Oxidized paint improved after polish"><figcaption class="minitext" style="padding:10px 12px">Oxidized paint — Paint Enhancement</figcaption></figure>
+        <figure class="card"><img src="[images.unsplash.com](https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=1600&auto=format&fit=crop)" alt="Cloudy headlights restored to clarity"><figcaption class="minitext" style="padding:10px 12px">Cloudy headlights — Restoration</figcaption></figure>
+        <figure class="card"><img src="[images.unsplash.com](https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=1600&auto=format&fit=crop)" alt="Wheel and tire deep clean"><figcaption class="minitext" style="padding:10px 12px">Wheel & tire deep clean</figcaption></figure>
+        <figure class="card"><img src="[images.unsplash.com](https://images.unsplash.com/photo-1483721310020-03333e577078?q=80&w=1600&auto=format&fit=crop)" alt="Glossy black paint reflections after sealant"><figcaption class="minitext" style="padding:10px 12px">Sealant gloss boost</figcaption></figure>
+        <figure class="card"><img src="[images.unsplash.com](https://images.unsplash.com/photo-1550355291-9156aabf77bf?q=80&w=1600&auto=format&fit=crop)" alt="Clean engine bay after wipe-down"><figcaption class="minitext" style="padding:10px 12px">Engine bay detail</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="how">
+    <div class="wrap">
+      <h2>How booking works</h2>
+      <div class="steps">
+        <div class="card step">
+          <strong style="color:#EAF2FF">1) Choose a package</strong>
+          <p class="muted">Pick your service and add‑ons.</p>
+        </div>
+        <div class="card step">
+          <strong style="color:#EAF2FF">2) Pick a date & location</strong>
+          <p class="muted">We’re mobile and can bring water/power if needed.</p>
+        </div>
+        <div class="card step">
+          <strong style="color:#EAF2FF">3) Confirm</strong>
+          <p class="muted">We’ll confirm and send prep tips.</p>
+        </div>
+        <div class="card step">
+          <strong style="color:#EAF2FF">4) Pay on completion</strong>
+          <p class="muted">Card, Apple Pay, or cash. Deposits for ceramic projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="alt">
+    <div class="wrap">
+      <h2>Reviews</h2>
+      <div class="card" style="padding:16px">
+        <ul style="margin:0;padding-left:18px">
+          <li>“Car looks brand new. Worth every penny.” — <strong>Alex R.</strong></li>
+          <li>“They removed stains I thought were permanent.” — <strong>Brianna D.</strong></li>
+          <li>“On time, professional, and super friendly.” — <strong>Marcus T.</strong></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service area -->
+  <section>
+    <div class="wrap">
+      <h2>Service area</h2>
+      <div class="contact-grid">
+        <!-- Google Map embed centered on Alliance -->
+        <div class="card map" aria-label="Map of Alliance, OH">
+          <iframe
+            title="Alliance, OH Map"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="[google.com](https://www.google.com/maps?q=Alliance%2C%20OH&output=embed)">
+          </iframe>
+        </div>
+        <div class="card" style="padding:16px">
+          <p class="muted">First 20 miles free, then $1/mile travel fee.</p>
+          <div class="divider"></div>
+          <p class="minitext">We reschedule for heavy rain or unsafe conditions at no charge.</p>
+          <div class="divider"></div>
+          <!-- Click-to-text helper link -->
+          <p><a class="btn small" href="sms:+13302573987?&body=Hi%2C%20I%27m%20in%20Alliance%20and%20want%20to%20book%20a%20detail.%20Vehicle%3A%20%5Byear%20make%20model%5D.%20Package%3A%20%5Bchoose%5D.">Click to text us</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt faq">
+    <div class="wrap">
+      <h2>FAQ</h2>
+      <details>
+        <summary><strong>How long does a Full Detail take?</strong></summary>
+        <p>Typically 3–5 hours depending on size and condition.</p>
+      </details>
+      <details>
+        <summary><strong>Do you need my water or power?</strong></summary>
+        <p>We’re self‑contained for most jobs. For larger services, a standard outlet helps.</p>
+      </details>
+      <details>
+        <summary><strong>Will detailing remove all scratches?</strong></summary>
+        <p>Washing and sealants won’t remove scratches. Paint Enhancement reduces light swirls; deeper defects need correction.</p>
+      </details>
+      <details>
+        <summary><strong>Do you work in rain or extreme heat?</strong></summary>
+        <p>We’ll reschedule for heavy rain or unsafe conditions at no charge.</p>
+      </details>
+      <details>
+        <summary><strong>What’s your cancellation policy?</strong></summary>
+        <p>24‑hour notice. Same‑day cancellations may forfeit deposit.</p>
+      </details>
+      <div class="sp-18"></div>
+      <div class="card" style="padding:16px">
+        <strong style="color:#EAF2FF">Prep tips</strong>
+        <ul style="margin:8px 0 0;padding-left:18px">
+          <li>Remove personal items from seats, floor, and trunk.</li>
+          <li>Child seats can remain; ask if you want them steam‑sanitized.</li>
+          <li>Share any concerns (allergies, odors, problem areas) beforehand.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Booking -->
+  <section id="contact">
+    <div class="wrap">
+      <h2>Book now</h2>
+      <div class="contact-grid">
+        <div class="card" style="padding:16px">
+          <form id="bookingForm" novalidate>
+            <div class="row">
+              <div>
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" placeholder="Jane Smith" required />
+              </div>
+              <div>
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="330-257-3987" required />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="brienzabrady@yahoo.com" required />
+              </div>
+              <div>
+                <label for="service">Service</label>
+                <select id="service" name="service" required>
+                  <option value="">Select a package</option>
+                  <option>Express Wash</option>
+                  <option>Interior Refresh</option>
+                  <option>Exterior Shine</option>
+                  <option>Full Detail</option>
+                  <option>Paint Enhancement</option>
+                  <option>Ceramic Coating (inspection)</option>
+                </select>
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <label for="vehicle">Vehicle</label>
+                <input id="vehicle" name="vehicle" type="text" placeholder="2020 Honda Civic (sedan)" required />
+              </div>
+              <div>
+                <label for="date">Preferred date</label>
+                <input id="date" name="date" type="date" required />
+              </div>
+            </div>
+            <div>
+              <label for="address">Service address</label>
+              <input id="address" name="address" type="text" placeholder="123 Main St, Alliance, OH" required />
+            </div>
+            <div>
+              <label for="notes">Notes / add‑ons</label>
+              <textarea id="notes" name="notes" placeholder="Pet hair, stains, special requests..."></textarea>
+            </div>
+            <div class="sp-12"></div>
+            <button class="btn" type="submit">Request Booking</button>
+            <p class="note">By submitting, you agree to be contacted about your appointment. No spam—ever.</p>
+            <p id="formMsg" class="minitext" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div>
+          <div class="card" style="padding:16px">
+            <p><strong style="color:#EAF2FF">Call/Text:</strong> <a href="tel:+13302573987">330‑257‑3987</a></p>
+            <p><strong style="color:#EAF2FF">Email:</strong> <a href="mailto:brienzabrady@yahoo.com">brienzabrady@yahoo.com</a></p>
+            <div class="divider"></div>
+            <!-- Click-to-text prominent button -->
+            <p><a class="btn small" href="sms:+13302573987?&body=Hi%20B%26J%2C%20can%20I%20book%20a%20detail%20in%20Alliance%3F%20Vehicle%3A%20%5Byear%20make%20model%5D.%20Package%3A%20%5Bchoose%5D.">Click to text us</a></p>
+            <p class="muted">Need same‑day? Text us pictures of your vehicle for the fastest quote.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="center">
+        <div style="color:#EAF2FF;font-weight:800;font-family:Montserrat,Inter,sans-serif">B&J Detailing Co</div>
+        <div class="minitext">© <span id="year"></span> B&J Detailing Co. All rights reserved.</div>
+        <div class="minitext"><a href="#" style="color:#9FB7D6">Terms</a> • <a href="#" style="color:#9FB7D6">Privacy</a> • Insurance info on request</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Lightweight form handler: validates, then opens a prefilled email to your inbox.
+    const form = document.getElementById('bookingForm');
+    const formMsg = document.getElementById('formMsg');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      for (const key of ['name','phone','email','service','vehicle','date','address']){
+        if(!data[key]){ formMsg.textContent = 'Please complete all required fields.'; return; }
+      }
+      const subject = encodeURIComponent('New Booking Request — ' + data.service);
+      const body = encodeURIComponent(
+`Name: ${data.name}
+Phone: ${data.phone}
+Email: ${data.email}
+Service: ${data.service}
+Vehicle: ${data.vehicle}
+Preferred date: ${data.date}
+Address: ${data.address}
+Notes: ${data.notes || '(none)'}`
+      );
+      // Sends to your inbox
+      window.location.href = `mailto:brienzabrady@yahoo.com?subject=${subject}&body=${body}`;
+      formMsg.textContent = 'Opening your email app to send the request...';
+    });
+  </script>
+</body>
+</html>
